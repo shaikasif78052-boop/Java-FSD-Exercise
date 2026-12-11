@@ -1,0 +1,2 @@
+Reconstructed from: employee_management_spring_boot_interactive_guide.html
+The Java source files and pom.xml are extracted from the code blocks in the guide.
